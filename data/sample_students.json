@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Likhith",
+    "education": "BE Computer Science",
+    "experience": "Beginner",
+    "career_goal": "AI Engineer",
+    "skills": ["Java", "SQL", "HTML", "CSS"]
+  },
+  {
+    "name": "Rahul",
+    "education": "BCA",
+    "experience": "Beginner",
+    "career_goal": "Frontend Developer",
+    "skills": ["HTML", "CSS"]
+  },
+  {
+    "name": "Priya",
+    "education": "Mechanical Engineering",
+    "experience": "Intermediate",
+    "career_goal": "Data Analyst",
+    "skills": ["Excel", "SQL"]
+  },
+  {
+    "name": "Ananya",
+    "education": "Commerce",
+    "experience": "Beginner",
+    "career_goal": "Software Engineer",
+    "skills": ["Python"]
+  }
+]
